@@ -1,0 +1,23 @@
+{
+  "appId": "sa.floated.hub",
+  "appName": "Floated Hub",
+  "webDir": "www",
+  "server": {
+    "url": "https://floated-quality.netlify.app/",
+    "errorPath": "index.html",
+    "allowNavigation": [
+      "floated-quality.netlify.app",
+      "script.google.com",
+      "script.googleusercontent.com",
+      "drive.google.com",
+      "lh3.googleusercontent.com"
+    ]
+  },
+  "android": {
+    "backgroundColor": "#FFFBF0"
+  },
+  "ios": {
+    "backgroundColor": "#FFFBF0",
+    "contentInset": "never"
+  }
+}
